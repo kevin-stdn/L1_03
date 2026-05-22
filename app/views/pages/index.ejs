@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSM</title>
+  </head>
+  <body>
+    <main>
+      <form action="/salario" method="post">
+        <label for="isalario">Salário do colaborador:</label>
+        <input
+          type="number"
+          name="salario"
+          id="isalario"
+          value="<%= valores.salario %>"
+          placeholder="Digite o salário:"
+        />
+
+        <!-- <label for="ireajuste">Reajuste:</label>
+        <input type="number" name="reajuste" id="ireajuste" /> -->
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <div class="retorno">
+        <h3>Temos dados de retorno</h3>
+
+        <% if(retorno) { %>
+          <p>Salário: <%= retorno.salario %></p>
+          <p>Percentual de aumento: <%= retorno.percentual %> %</p>
+          <p>Aumento: <%= retorno.aumento %></p>
+          <p>Novo Salário: <%= retorno.novoSalario %> </p>
+          <% } %>
+      </div>
+    </main>
+  </body>
+</html>
